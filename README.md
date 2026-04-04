@@ -1,7 +1,8 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:161B22,100:1F6FEB&amp;height=220&amp;section=header&amp;text=🛡️%20Cyfer%20Trace&amp;fontSize=52&amp;fontColor=58A6FF&amp;fontAlignY=35&amp;desc=VNC%20Security%20%26%20Data%20Exfiltration%20Detection%20System&amp;descSize=18&amp;descAlignY=55&amp;descColor=8B949E&amp;animation=fadeIn" width="100%"/>
+# 🛡️ Cyfer Trace
+
+### VNC Security & Data Exfiltration Detection System
 
 <!-- Winner Badge -->
 <br/>
@@ -413,7 +414,7 @@ All access is secured through **WireGuard VPN** with role-based segmentation:
 </tr>
 <tr>
 <td align="center">🛡️ Security</td>
-<td><img src="https://img.shields.io/badge/Wazuh_SIEM-3CBCE8?style=flat-square"/> <img src="https://img.shields.io/badge/Zeek-000000?style=flat-square"/> <img src="https://img.shields.io/badge/Suricata_IDS/IPS-EF3B2D?style=flat-square"/></td>
+<td><img src="https://img.shields.io/badge/Wazuh_SIEM-3CBCE8?style=flat-square"/> <img src="https://img.shields.io/badge/Zeek-000000?style=flat-square"/> <img src="https://img.shields.io/badge/Suricata_IDS%2FIPS-EF3B2D?style=flat-square"/></td>
 </tr>
 <tr>
 <td align="center">📡 Packet Analysis</td>
@@ -542,7 +543,7 @@ Because the setup depends on controlled SIH lab infrastructure (cloud networking
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🥇_WINNER-Smart_India_Hackathon_2025-FFD700?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/🏆_WINNER-Smart_India_Hackathon_2025-FFD700?style=for-the-badge&amp;labelColor=0D1117"/>
 
 <br/><br/>
 
@@ -568,9 +569,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=120&section=footer" width="100%"/>
-
-<br/>
+---
 
 **Built with 🛡️ by Team Cyfer Trace**
 
