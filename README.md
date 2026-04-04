@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ Cyfer Trace
+# 🛡️Team Cyfer Trace
 
 ### VNC Security & Data Exfiltration Detection System
 
