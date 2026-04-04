@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=220&section=header&text=🛡️%20Cyfer%20Trace&fontSize=52&fontColor=58A6FF&fontAlignY=35&desc=VNC%20Security%20%26%20Data%20Exfiltration%20Detection%20System&descSize=18&descAlignY=55&descColor=8B949E&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:161B22,100:1F6FEB&amp;height=220&amp;section=header&amp;text=🛡️%20Cyfer%20Trace&amp;fontSize=52&amp;fontColor=58A6FF&amp;fontAlignY=35&amp;desc=VNC%20Security%20%26%20Data%20Exfiltration%20Detection%20System&amp;descSize=18&amp;descAlignY=55&amp;descColor=8B949E&amp;animation=fadeIn" width="100%"/>
 
 <!-- Winner Badge -->
 <br/>
